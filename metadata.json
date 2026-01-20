@@ -1,0 +1,7 @@
+{
+  "name": "Auth App",
+  "description": "Email and Password Authentication using Firebase CDN.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
